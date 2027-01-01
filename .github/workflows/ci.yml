@@ -58,7 +58,7 @@ jobs:
       # `go` directive is newer, so this pin cannot drop below it while go.mod
       # targets 1.27. Keep it equal to GOLANGCI_VERSION in the Makefile.
       - name: Lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.13.2
 
